@@ -1,7 +1,7 @@
 {
   "name": "cuarenta",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,12 +11,12 @@
     "type-check": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@dotrino/identity": "0.117.2",
+    "@dotrino/identity": "0.143.1",
     "@dotrino/install": "0.3.3",
     "@dotrino/lobby": "0.10.2",
     "@dotrino/nav": "0.3.0",
     "@dotrino/profile": "0.20.1",
-    "@dotrino/proxy-client": "0.36.1",
+    "@dotrino/proxy-client": "0.54.0",
     "@dotrino/reputation": "0.12.0",
     "@dotrino/share": "0.3.0",
     "@dotrino/store": "0.12.3",
